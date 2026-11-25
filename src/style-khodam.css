@@ -1,0 +1,12 @@
+@import "tailwindcss";
+.nav{
+        display: inline-block;
+        box-shadow: 8px 8px 8px;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        background-color: rgb(30, 255, 90);
+        border-radius: 20px;
+        opacity: 70%;
+        height: 60px;
+    }
